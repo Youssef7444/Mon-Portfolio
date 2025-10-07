@@ -1,0 +1,91 @@
+/* Amélioration visuelle du portfolio */
+
+/* Police générale */
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+/* Sections */
+section {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+section h2 {
+  color: #0d6efd;
+  letter-spacing: 1px;
+}
+
+/* Cartes (Projets & Compétences) */
+.card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 10px;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Boutons */
+.btn-primary {
+  background: linear-gradient(45deg, #0d6efd, #007bff);
+  border: none;
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #007bff, #0d6efd);
+}
+
+/* Section Accueil */
+#accueil {
+  background: linear-gradient(to bottom right, #f8f9fa, #e9ecef);
+}
+
+/* Section Contact */
+#contact {
+  background: linear-gradient(135deg, #212529, #343a40);
+}
+#contact a {
+  text-decoration: none;
+  font-weight: 500;
+}
+#contact a:hover {
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+/* Listes formations */
+.list-group-item {
+  background: transparent;
+  border: none;
+  font-size: 1.1rem;
+}
+/* Changement de couleur au survol des sections */
+#competences:hover {
+  background-color: #e3f2fd; 
+  transition: background-color 0.3s ease;
+}
+
+#projets:hover {
+  background-color: #d6cdf7; 
+  transition: background-color 0.3s ease;
+}
+.card a {
+  color: inherit; 
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
